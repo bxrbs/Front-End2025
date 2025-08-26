@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(202, 195, 195);
+}
+
+header{
+    background-color: gold;
+}
+
+nav button{
+    display: inline-block;
+    align-content: right;
+}
+
+.button{
+    background-color: black;
+    color: white;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#novedades{
+    padding: 10px;
+}
+
+#right-div{
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+}
+
+
+#promo{
+    padding: 10px;
+}
+
+#best{
+    align-content: center;    
+    padding: 10px;
+
+}
+
+.contenido{
+    background-color: white;
+}
+
+footer{
+    background-color: gold;
+    text-align-last: right;
+    padding: 5px;
+}
