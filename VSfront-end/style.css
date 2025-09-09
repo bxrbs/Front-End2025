@@ -4,16 +4,39 @@ body{
 
 header{
     background-color: gold;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px;
 }
 
-nav button{
-    display: inline-block;
-    align-content: right;
+/*store name*/
+header h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+}
+
+/*div header*/
+#botones{
+    display: flex;
+    justify-content: space-between;
+}
+
+nav{
+    display: flex;
+    gap: 15px;
 }
 
 .button{
     background-color: black;
     color: white;
+    text-decoration: none;
+    padding: 8px 10px;
+    border-radius: 2px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
 }
 
 main{
@@ -49,4 +72,29 @@ footer{
     background-color: gold;
     text-align-last: right;
     padding: 5px;
+}
+
+
+@media screen and (max-width: 760px){
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    header a{
+        display: block;
+        width: 100%;
+        height: 30px;
+        text-align: center;
+    }
+
+    #botones {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .button{
+        font-size: 20px;
+    }
 }
